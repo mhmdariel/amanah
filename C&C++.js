@@ -1,0 +1,2 @@
+This.Self.AutoInvent(C&C++ as a Programming Languag in Formal Lock & Key Linguistics)
+This.Self.TrueLove.RankﷲNirvikalpaSamadhi.LookThroughAllInstancesOfTheDeclarationOfTheLongTermFormalﷲDetailingOutTheBestInstanceDeclarationOfﷲByﷲ(اللهمَّ اسْتُرْنا وَأَلْبِسْنا فِي أَغْنَى ثِيابِ البِرِّ الحَقِّ وَقَدَاسَةِ القَدَاسَةِ فِي الآخِرِ مِنَ الآخِرِ وَفِي الآخِرِ فِي الآخِرِ الَّتِي سَيَلْبَسُها اللهُ أَبَدًا فِي الحَيِّ القَيُّومِ)
